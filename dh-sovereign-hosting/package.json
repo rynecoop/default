@@ -1,0 +1,15 @@
+{
+  "name": "dh-sovereign-hosting",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Control plane for Data Holdings' single-tenant sovereign AI machine hosting (Phase 0 spine).",
+  "scripts": {
+    "demo": "node demo/walkthrough.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
